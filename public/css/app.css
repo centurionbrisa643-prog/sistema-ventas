@@ -1,0 +1,93 @@
+/* =========================================================
+   Ajustes propios del Sistema de Ventas
+   (complementan al template BRACKET, no lo reemplazan)
+   ========================================================= */
+
+/* Avatar con la inicial del usuario en la barra superior */
+.avatar-ini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #17A2B8;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Botón "ver contraseña" dentro de los campos de clave */
+.input-clave { position: relative; }
+.input-clave .form-control { padding-right: 40px; }
+.input-clave .btn-ver-clave {
+  position: absolute;
+  top: 0; right: 0;
+  height: 100%;
+  width: 40px;
+  border: 0;
+  background: transparent;
+  color: #868ba1;
+  cursor: pointer;
+}
+.input-clave .btn-ver-clave:hover { color: #17A2B8; }
+
+/* Login */
+.login-fondo {
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom right, rgba(30, 40, 60, .92), rgba(23, 162, 184, .85));
+}
+.login-icono { font-size: 48px; line-height: 1; }
+
+/* Tarjetas del Dashboard */
+.card-indicador { transition: transform .2s; }
+.card-indicador:hover { transform: translateY(-3px); }
+
+/* Resumen de productos (gráfico de dona) */
+.dona-wrapper { position: relative; width: 160px; height: 160px; }
+.dona-centro {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center; line-height: 1.1;
+}
+.leyenda-color { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; }
+
+/* Tablas */
+table.dataTable tbody td { vertical-align: middle; }
+.dataTables_wrapper .dataTables_length { margin-bottom: 10px; }
+.flex-fill { flex: 1 1 auto; }
+
+/* =========================================================
+   PALETA DEL SISTEMA: VIOLETA / ÍNDIGO
+   (colores sobre los mismos componentes de BRACKET)
+   ========================================================= */
+.br-sideleft { background-color: #241a3d; }
+.br-menu-link:hover, .br-menu-link:focus { background-color: #1c1431; }
+.br-menu-link.show-sub { background-color: #191129; }
+.br-menu-link.active { background-color: #6f42c1; }
+.br-menu-sub .nav-link:hover, .br-menu-sub .nav-link:focus,
+.br-menu-sub .nav-link.active { color: #b794f6; }
+.br-menu-sub .nav-link:hover::before, .br-menu-sub .nav-link:focus::before,
+.br-menu-sub .nav-link.active::before { background-color: #b794f6; }
+.sidebar-label.tx-info { color: #b794f6 !important; }
+.br-logo a, .br-logo a span { color: #6f42c1; }
+.br-pageheader { background-color: #f3effa; }
+
+.btn-primary, .btn-info { background-color: #6f42c1; border-color: #6f42c1; }
+.btn-primary:hover, .btn-info:hover,
+.btn-primary:focus, .btn-info:focus { background-color: #5a32a3; border-color: #5a32a3; }
+.btn-outline-info { color: #6f42c1; border-color: #6f42c1; }
+.btn-outline-info:hover { background-color: #6f42c1; border-color: #6f42c1; color: #fff; }
+.page-item.active .page-link,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+  background: #6f42c1 !important; border-color: #6f42c1 !important; color: #fff !important;
+}
+.form-control:focus { border-color: #b794f6; }
+.avatar-ini { background-color: #6f42c1; }
+.tx-info { color: #6f42c1 !important; }
+.input-clave .btn-ver-clave:hover { color: #6f42c1; }
+
+.login-fondo { background-image: linear-gradient(135deg, #241a3d 0%, #6f42c1 60%, #6610f2 100%); }
+.login-wrapper { border-top: 4px solid #6f42c1; }
+.rounded.card-indicador { border-radius: 10px !important; }
+
+/* Tablas con desplazamiento horizontal en pantallas chicas (celular) */
+.table-wrapper { overflow-x: auto; }
